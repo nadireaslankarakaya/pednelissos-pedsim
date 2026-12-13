@@ -1,0 +1,95 @@
+{
+  "format": "batch_3.40",
+  "rows": [
+    {
+      "PARAMETERS": {
+        "ROADS": "<DATA>/streets/merged_v2_alpaths_split1_draped_geometryv2.gpkg",
+        "CENTERS": [
+          "<DATA>/centres/bc_01_Agora.gpkg",
+          "<DATA>/centres/bc_02_Market_Building.gpkg",
+          "<DATA>/centres/bc_03_Northern_Gate.gpkg|layername=bc",
+          "<DATA>/centres/bc_04_Western_Gate.gpkg",
+          "<DATA>/centres/bc_05_Southern_Gate.gpkg",
+          "<DATA>/centres/bc_06_Lower_City_Gate.gpkg",
+          "<DATA>/centres/bc_07_Military_Tower.gpkg",
+          "<DATA>/centres/bc_09_Customs_Building.gpkg",
+          "<DATA>/centres/bc_14_Bouleuterion_Church.gpkg",
+          "<DATA>/centres/bc_23_Apollo_Sanctuary.gpkg"
+        ],
+        "NEW_CENTERS": null,
+        "ALLOC": 1,
+        "DEM": "<DATA>/dem/dem_pednelissos_1m_2605.tif",
+        "N_TRIPS": 40000,
+        "WEIGHT_MODE": 0,
+        "RULE": 0,
+        "BETA": 0.01,
+        "P_RANDOM": 0.25,
+        "MAX_STEPS": 20000,
+        "CLUSTER_TOL": 0.5,
+        "SNAP_TOL": 10.0,
+        "KERNEL_R": 3,
+        "RUN_NAME": "Kontrol_H_s01",
+        "SEED": 1,
+        "MODE": 0,
+        "LHS_N": 200,
+        "W_MIN": 0.2,
+        "W_MAX": 5.0,
+        "NULL_K": 0,
+        "NULL_N": 100,
+        "CLUSTER_R": 0.0,
+        "PERIOD_FIELD": "",
+        "BASE_VALUE": "",
+        "NEW_VALUE": "",
+        "AXIS_CODES": "S_01,S_02a,S_02"
+      },
+      "OUTPUTS": {
+        "OUTPUT_DIR": "<OUTPUT>/1025_1152"
+      }
+    },
+    {
+      "PARAMETERS": {
+        "ROADS": "<DATA>/streets/merged_v2_alpaths_split1_draped_geometryv2.gpkg",
+        "CENTERS": [
+          "<DATA>/centres/bc_01_Agora.gpkg",
+          "<DATA>/centres/bc_02_Market_Building.gpkg",
+          "<DATA>/centres/bc_03_Northern_Gate.gpkg|layername=bc",
+          "<DATA>/centres/bc_04_Western_Gate.gpkg",
+          "<DATA>/centres/bc_05_Southern_Gate.gpkg",
+          "<DATA>/centres/bc_06_Lower_City_Gate.gpkg",
+          "<DATA>/centres/bc_07_Military_Tower.gpkg",
+          "<DATA>/centres/bc_09_Customs_Building.gpkg",
+          "<DATA>/centres/bc_14_Bouleuterion_Church.gpkg",
+          "<DATA>/centres/bc_23_Apollo_Sanctuary.gpkg"
+        ],
+        "NEW_CENTERS": null,
+        "ALLOC": 1,
+        "DEM": "<DATA>/dem/dem_pednelissos_1m_2605.tif",
+        "N_TRIPS": 2000,
+        "WEIGHT_MODE": 0,
+        "RULE": 0,
+        "BETA": 10.0,
+        "P_RANDOM": 0.25,
+        "MAX_STEPS": 20000,
+        "CLUSTER_TOL": 0.5,
+        "SNAP_TOL": 10.0,
+        "KERNEL_R": 3,
+        "RUN_NAME": "Kontrol_beta10",
+        "SEED": 1,
+        "MODE": 0,
+        "LHS_N": 200,
+        "W_MIN": 0.2,
+        "W_MAX": 5.0,
+        "NULL_K": 0,
+        "NULL_N": 100,
+        "CLUSTER_R": 0.0,
+        "PERIOD_FIELD": "",
+        "BASE_VALUE": "",
+        "NEW_VALUE": "",
+        "AXIS_CODES": "S_01,S_02a,S_02"
+      },
+      "OUTPUTS": {
+        "OUTPUT_DIR": "<OUTPUT>/1025_1152"
+      }
+    }
+  ]
+}

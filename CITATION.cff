@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite it as below."
+title: "Pednelissos Pedestrian Movement Simulation (PedSim)"
+version: "1.0.0"
+authors:
+  - family-names: "Aslan Karakaya"
+    given-names: "Nadire"
+license: GPL-3.0
